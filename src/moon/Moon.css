@@ -1,0 +1,56 @@
+.container-moon{
+  background-image: url("./assets/background2.png");
+  min-height: 100vh;
+  background-size: cover;
+  position: relative;
+  padding: 0 40px 0px 40px;
+}
+.main-part{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 10%;
+}
+.moon-image{
+  width: 445px;
+}
+.name{
+  margin-top: 0;
+  font-family: "Barlow Condensed", serif;
+  font-size: 28px;
+  text-align: left;
+  margin-left: 200px;
+}
+.info-block{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 120px;
+  padding: 30px 0px;
+  text-align: left;
+}
+.info-h3{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 16px;
+}
+.right-side-block{
+  line-height: 1.5;
+  width: 30%;
+  text-align: left;
+}
+.right-side-block h1{
+  font-family: "Barlow Condensed", serif;
+  font-size: 100px;
+}
+.tabs-planet{
+  backdrop-filter: none;
+  padding: 15px 15px 15px 0px;
+  font-family: "Barlow Condensed", sans-serif;
+  color: white;
+}
+
+.tabs-planet .MuiTab-root,
+.tabs-planet .tab {
+  color: #fff !important;
+}

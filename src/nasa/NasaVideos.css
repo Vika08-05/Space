@@ -1,0 +1,94 @@
+.nasa-section {
+  padding: 48px 16px;
+  background-color: black;
+}
+
+.nasa-wrapper {
+  margin: 0 auto;
+  max-width: 1400px;
+}
+
+.nasa-title {
+  font-family: "Barlow Condensed", serif;
+  letter-spacing: 4px;
+  text-align: left;
+  margin: 0 0 24px;
+}
+
+.nasa-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.nasa-card {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.nasa-cardTitle {
+  font-family: "Barlow Condensed", serif;
+  letter-spacing: 2px;
+  text-align: left;
+  margin: 0 0 12px;
+}
+
+.nasa-cardText {
+  text-align: left;
+  margin: 0 0 12px;
+  font-family: "Barlow Condensed", sans-serif;
+}
+
+.nasa-videos {
+  display: grid;
+  gap: 16px;
+}
+
+.nasa-video {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 12px;
+}
+
+.nasa-videoTitle {
+  text-align: left;
+  margin: 0 0 10px;
+  font-family: "Barlow Condensed", serif;
+  letter-spacing: 1px;
+}
+
+.nasa-player {
+  width: 100%;
+  max-height: 320px;
+  border-radius: 10px;
+  background: black;
+}
+
+.nasa-embed {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: black;
+}
+
+.nasa-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.nasa-link {
+  display: inline-block;
+  text-align: left;
+  margin-top: 10px;
+  font-family: "Barlow Condensed", sans-serif;
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
