@@ -1,0 +1,107 @@
+.crew {
+	min-height: calc(100vh - 88px);
+	display: flex;
+	align-items: center;
+	padding: 24px 40px 48px;
+}
+
+.crew-wrapper {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.crew-title {
+    margin-top: 0;
+    font-family: "Barlow Condensed", serif;
+    font-size: 28px;
+    text-align: left;
+}
+
+.crew-grid {
+	display: grid;
+	grid-template-columns: 1.1fr 0.9fr;
+	gap: 28px;
+	align-items: center;
+}
+
+.crew-copy {
+	text-align: left;
+}
+
+.crew-role {
+	font-family: "Bellefair", serif;
+	letter-spacing: 1px;
+	opacity: 0.7;
+	text-transform: uppercase;
+	font-size: 22px;
+}
+
+.crew-name {
+	margin: 12px 0 14px;
+	font-family: "Bellefair", serif;
+	letter-spacing: 1px;
+	font-size: clamp(38px, 4vw, 56px);
+}
+
+.crew-bio {
+	max-width: 58ch;
+	font-family: "Barlow Condensed", sans-serif;
+	line-height: 1.6;
+	opacity: 0.92;
+}
+
+.crew-dots {
+	display: flex;
+	gap: 14px;
+	margin-top: 28px;
+	align-items: center;
+}
+
+.crew-dot {
+	width: 12px;
+	height: 12px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.55);
+	background: transparent;
+	cursor: pointer;
+	padding: 0;
+}
+
+.crew-dot:hover {
+	border-color: rgba(255, 255, 255, 0.9);
+}
+
+.crew-dot.isActive {
+	background: var(--white);
+	border-color: var(--white);
+}
+
+.crew-dot:focus-visible {
+	outline: 2px solid var(--white);
+	outline-offset: 4px;
+}
+
+.crew-media {
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+}
+
+@media (max-width: 900px) {
+	.crew {
+		padding: 16px 20px 40px;
+	}
+
+	.crew-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.crew-media {
+		order: -1;
+	}
+
+	.crew-title {
+		margin-bottom: 18px;
+	}
+}

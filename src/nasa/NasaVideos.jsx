@@ -104,7 +104,6 @@ export default function NasaVideos() {
     <section className="nasa-section" aria-label="NASA videos">
       <div className="nasa-wrapper">
         <div className="nasa-grid">
-
           <div className="nasa-card">
             <div className="nasa-embed">
               <iframe

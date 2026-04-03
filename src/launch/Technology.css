@@ -1,0 +1,33 @@
+.tech-dots {
+	display: flex;
+	gap: 14px;
+	margin-top: 28px;
+	align-items: center;
+}
+
+.tech-dot {
+	width: 40px;
+	height: 40px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.55);
+	background: transparent;
+	cursor: pointer;
+	padding: 0;
+}
+
+.tech-dot:hover {
+	border-color: rgba(255, 255, 255, 0.9);
+}
+
+.tech-dot.isActive {
+	background: var(--white);
+	border-color: var(--white);
+}
+
+.tech-dot:focus-visible {
+	outline: 2px solid var(--white);
+	outline-offset: 4px;
+}
+.tech-dot.isActive span {
+    color: black;
+}

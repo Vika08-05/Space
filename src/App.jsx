@@ -4,8 +4,10 @@ import logo from "./assets/logo.png";
 import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
 import Moon from "./moon/Moon";
+import Crew from "./crew/Crew";
 import SolarSystem from "./solar/SolarSystem";
 import NasaVideos from "./nasa/NasaVideos";
+import Technology from "./launch/Technology";
 
 function a11yProps(index) {
   return {
@@ -188,6 +190,7 @@ function App() {
                 <Tab className="tab" label="00 Home" {...a11yProps(0)} />
                 <Tab className="tab" label="01 Destination" {...a11yProps(1)} />
                 <Tab className="tab" label="02 Crew" {...a11yProps(2)} />
+                <Tab className="tab" label="03 Technology" {...a11yProps(3)} />
               </Tabs>
             </div>
 
@@ -213,14 +216,21 @@ function App() {
                 <Moon />
               </div>
             )}
+
+            {value === 2 && (
+              <div id="crew">
+                <Crew />
+              </div>
+            )}
+            {value === 3 && (
+              <div id="technology">
+                <Technology />
+              </div>
+            )}
           </div>
-
         </div>
-        
       </section>
-
       <SolarSystem onMoonClick={handleOpenMoonDestination} />
-
       <NasaVideos />
       
     </>
